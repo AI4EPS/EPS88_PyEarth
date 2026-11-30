@@ -23,6 +23,7 @@ exclude_docs: |
   !notebooks/10_where_basalt.ipynb
   !notebooks/11_water_masses.ipynb
   !notebooks/12_climate_pinn.ipynb
+  !notebooks/13_machine_hears.ipynb
   !notebooks/14a_ground_shaking.ipynb
   !notebooks/14b_el_nino.ipynb
   !notebooks/14c_mars_weather.ipynb
@@ -39,6 +40,7 @@ exclude_docs: |
   !notebooks/08_how_long_frozen_solution.ipynb
   !notebooks/09_explosion_or_earthquake_solution.ipynb
   !notebooks/10_where_basalt_solution.ipynb
+  !notebooks/11_water_masses_solution.ipynb
 repo_name: "AI4EPS/EPS88_PyEarth"
 repo_url: "https://github.com/AI4EPS/EPS88_PyEarth"
 
@@ -67,6 +69,7 @@ nav:
     - "Week 10 — Where was this basalt made?": notebooks/10_where_basalt.ipynb
     - "Week 11 — Can a computer sort the ocean into its water masses?": notebooks/11_water_masses.ipynb
     - "Week 12 — If CO2 jumped to four times, how warm would Earth get, and when?": notebooks/12_climate_pinn.ipynb
+    - "Week 13 — Can a machine hear an earthquake?": notebooks/13_machine_hears.ipynb
     - "Week 14a (final project) — How hard will the ground shake at distance R from a magnitude M earthquake?": notebooks/14a_ground_shaking.ipynb
     - "Week 14b (final project) — Record monthly warmth in the Pacific: is a record El Niño coming, and how far ahead can we forecast it?": notebooks/14b_el_nino.ipynb
     - "Week 14c (final project) — Is Mars's air thinning, or is Curiosity just climbing?": notebooks/14c_mars_weather.ipynb
@@ -84,3 +87,4 @@ nav:
     - "Week 8 — How long was the Earth frozen?": notebooks/08_how_long_frozen_solution.ipynb
     - "Week 9 — Earthquake or nuclear explosion?": notebooks/09_explosion_or_earthquake_solution.ipynb
     - "Week 10 — Where was this basalt made?": notebooks/10_where_basalt_solution.ipynb
+    - "Week 11 — Can a computer sort the ocean into its water masses?": notebooks/11_water_masses_solution.ipynb
