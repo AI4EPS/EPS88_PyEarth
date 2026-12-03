@@ -41,6 +41,7 @@ exclude_docs: |
   !notebooks/09_explosion_or_earthquake_solution.ipynb
   !notebooks/10_where_basalt_solution.ipynb
   !notebooks/11_water_masses_solution.ipynb
+  !notebooks/12_climate_pinn_solution.ipynb
 repo_name: "AI4EPS/EPS88_PyEarth"
 repo_url: "https://github.com/AI4EPS/EPS88_PyEarth"
 
@@ -88,3 +89,4 @@ nav:
     - "Week 9 — Earthquake or nuclear explosion?": notebooks/09_explosion_or_earthquake_solution.ipynb
     - "Week 10 — Where was this basalt made?": notebooks/10_where_basalt_solution.ipynb
     - "Week 11 — Can a computer sort the ocean into its water masses?": notebooks/11_water_masses_solution.ipynb
+    - "Week 12 — If CO2 jumped to four times, how warm would Earth get, and when?": notebooks/12_climate_pinn_solution.ipynb
