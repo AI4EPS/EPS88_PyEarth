@@ -33,7 +33,7 @@ nothing to submit, and its worked solutions are published alongside it.
 | 10 | [Where was this basalt made?][w10] · [solutions][w10s] | Random forests and SVM, Cross-validation | Geochemistry |
 | 11 | [Can a computer sort the ocean into its water masses?][w11] · [solutions][w11s] | Clustering | Oceanography |
 | 12 | [If CO2 jumped to four times, how warm would Earth get, and when?][w12] · [solutions][w12s] | Neural networks | Climate science |
-| 13 | [Can a machine hear an earthquake?][w13] | Convolutional networks | Seismology |
+| 13 | [Can a machine hear an earthquake?][w13] · [solutions][w13s] | Convolutional networks | Seismology |
 | 14a | [How hard will the ground shake at distance R from a magnitude M earthquake?][t0] | Final project | Seismology / engineering |
 | 14b | [Record monthly warmth in the Pacific: is a record El Niño coming, and how far ahead can we forecast it?][t1] | Final project | Oceanography / climate |
 | 14c | [Is Mars's air thinning, or is Curiosity just climbing?][t2] | Final project | Planetary science |
@@ -96,3 +96,4 @@ weekly notebook **75%** · project **15%** · participation **10%**
 [w10s]: https://ai4eps.github.io/EPS88_PyEarth/notebooks/10_where_basalt_solution/
 [w11s]: https://ai4eps.github.io/EPS88_PyEarth/notebooks/11_water_masses_solution/
 [w12s]: https://ai4eps.github.io/EPS88_PyEarth/notebooks/12_climate_pinn_solution/
+[w13s]: https://ai4eps.github.io/EPS88_PyEarth/notebooks/13_machine_hears_solution/
